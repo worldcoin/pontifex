@@ -36,7 +36,7 @@ jobs:
               run: cargo build
 
             - name: Install cargo-hack
-              uses: taiki-e/install-action@8cca0918f8471c33515202b73f56ab27f2bed283 #v2.87.29 https://github.com/taiki-e/install-action/releases/tag/v2.87.29
+              uses: taiki-e/install-action@ab49d3c64680143e184118bed66a46419fc15519 #v2.90.5 https://github.com/taiki-e/install-action/releases/tag/v2.90.5
               with:
                   tool: cargo-hack@0.6.45
 
