@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.2.0](https://github.com/worldcoin/pontifex/compare/3.1.0...3.2.0) - 2026-12-02
+
+### Added
+
+- allow reusing ResponseSealer and ResponseOpener ([#66](https://github.com/worldcoin/pontifex/pull/66))
+
+### Other
+
+- run PR title validation on pull_request ([#80](https://github.com/worldcoin/pontifex/pull/80))
+- *(deps)* bump amannn/action-semantic-pull-request ([#77](https://github.com/worldcoin/pontifex/pull/77))
+- *(deps)* bump taiki-e/install-action from 2.87.29 to 2.90.5 ([#76](https://github.com/worldcoin/pontifex/pull/76))
+- *(deps)* bump EmbarkStudios/cargo-deny-action from 2.1.1 to 2.1.2 ([#78](https://github.com/worldcoin/pontifex/pull/78))
+- *(deps)* consolidate dependency updates ([#72](https://github.com/worldcoin/pontifex/pull/72))
+- *(deps)* bump taiki-e/install-action from 2.87.14 to 2.87.29 ([#69](https://github.com/worldcoin/pontifex/pull/69))
+- *(deps)* bump release-plz/action from 0.5.138 to 0.5.142 ([#70](https://github.com/worldcoin/pontifex/pull/70))
+
 ## [3.1.0](https://github.com/worldcoin/pontifex/compare/3.0.0...3.1.0) - 2026-10-19
 
 ### Added
